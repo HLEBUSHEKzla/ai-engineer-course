@@ -1,5 +1,6 @@
 anthropic>=2.3.0
 langchain-core>=1.9.2
 langchain-openai>=1.8.7
+langgraph>=1.2.25
 openai>=3.65.0
 python-dotenv>=1.0.0
