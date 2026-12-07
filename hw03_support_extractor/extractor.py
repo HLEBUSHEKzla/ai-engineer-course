@@ -15,7 +15,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # безкоштовна модель, яка підтримує JSON Mode
-MODEL = os.getenv("OPENROUTER_MODEL", "google/gemma-4-31b-it:free")
+MODEL = os.getenv("OPENROUTER_MODEL", "nvidia/nemotron-3.5-super-vl:free")
 MAX_TOKENS = 2000
 
 # JSON Mode гарантує тільки валідний JSON, а не потрібні поля,

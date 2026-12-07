@@ -13,7 +13,7 @@ python hw03_support_extractor/extractor.py "Вітаю, це Андрій. Дв�
 
 Потрібен ключ OpenRouter ([openrouter.ai/keys](https://openrouter.ai/keys)). Він додається в `.env` як `OPENROUTER_API_KEY`.
 
-За замовчуванням стоїть безкоштовна `google/gemma-4-31b-it:free`. Без поповнення рахунку на безкоштовних моделях доступно 50 запитів на день. Іншу модель можна задати в `.env` через `OPENROUTER_MODEL`, головне, щоб вона підтримувала `response_format`.
+За замовчуванням стоїть безкоштовна `nvidia/nemotron-3.5-super-vl:free`. Без поповнення рахунку на безкоштовних моделях доступно 50 запитів на день. Іншу модель можна задати в `.env` через `OPENROUTER_MODEL`, головне, щоб вона підтримувала `response_format`.
 
 ## Навіщо і System Prompt, і JSON Mode
 
