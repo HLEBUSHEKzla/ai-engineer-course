@@ -8,6 +8,7 @@
 - [`hw04_smart_agent`](hw04_smart_agent): агент, який сам шукає товари на складі
 - [`hw05_content_pipeline`](hw05_content_pipeline): заголовок і вступ до статті через ланцюжки LangChain
 - [`hw06_moderator_graph`](hw06_moderator_graph): модерація коментарів через граф на LangGraph
+- [`hw07_code_explorer`](hw07_code_explorer): пошук по коду за змістом, локально через Ollama і LanceDB
 
 ## Запуск
 
@@ -40,7 +41,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-API-ключі зберігаються у файлі `.env` у корені репозиторію: достатньо скопіювати `.env.example` в `.env` і вписати свій `ANTHROPIC_API_KEY` (ДЗ 1 і 2) та `OPENROUTER_API_KEY` (ДЗ 3–6). Файл `.env` додано в `.gitignore`, тож на GitHub ключі не потраплять. Скрипти з будь-якої папки знаходять їх автоматично.
+API-ключі зберігаються у файлі `.env` у корені репозиторію: достатньо скопіювати `.env.example` в `.env` і вписати свій `ANTHROPIC_API_KEY` (ДЗ 1 і 2) та `OPENROUTER_API_KEY` (ДЗ 3–6). Файл `.env` додано в `.gitignore`, тож на GitHub ключі не потраплять. Скрипти з будь-якої папки знаходять їх автоматично. Для ДЗ 7 ключ не потрібен, але треба встановити [Ollama](https://ollama.com/download).
 
 ## Додавання нового завдання
 

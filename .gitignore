@@ -10,3 +10,6 @@ __pycache__/
 
 .idea/
 .vscode/
+
+# векторна база з ДЗ 7
+.lancedb/
