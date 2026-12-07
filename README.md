@@ -4,10 +4,11 @@
 
 - [`hw01_ask_claude`](hw01_ask_claude): скрипт, що ставить запитання Claude через API
 - [`hw02_temperature_arena`](hw02_temperature_arena): порівняння відповідей з temperature 0.0 і 1.0
+- [`hw03_support_extractor`](hw03_support_extractor): розбір повідомлень служби підтримки в JSON через OpenRouter
 
 ## Запуск
 
-Потрібен Python 3.10 або новіший. Віртуальне середовище, залежності й API-ключ спільні для всього репозиторію, тому налаштування робиться один раз у корені.
+Потрібен Python 3.10 або новіший. Віртуальне середовище, залежності й API-ключі спільні для всього репозиторію, тому налаштування робиться один раз у корені.
 
 ```bash
 git clone https://github.com/HLEBUSHEKzla/ai-engineer-course.git
@@ -36,7 +37,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-API-ключ зберігається у файлі `.env` у корені репозиторію: достатньо скопіювати `.env.example` в `.env` і вписати свій `ANTHROPIC_API_KEY`. Файл `.env` додано в `.gitignore`, тож на GitHub ключ не потрапить. Скрипти з будь-якої папки знаходять його автоматично.
+API-ключі зберігаються у файлі `.env` у корені репозиторію: достатньо скопіювати `.env.example` в `.env` і вписати свій `ANTHROPIC_API_KEY` (ДЗ 1 і 2) та `OPENROUTER_API_KEY` (ДЗ 3). Файл `.env` додано в `.gitignore`, тож на GitHub ключі не потраплять. Скрипти з будь-якої папки знаходять їх автоматично.
 
 ## Додавання нового завдання
 
