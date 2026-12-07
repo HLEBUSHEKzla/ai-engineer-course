@@ -6,6 +6,7 @@
 - [`hw02_temperature_arena`](hw02_temperature_arena): порівняння відповідей з temperature 0.0 і 1.0
 - [`hw03_support_extractor`](hw03_support_extractor): розбір повідомлень служби підтримки в JSON через OpenRouter
 - [`hw04_smart_agent`](hw04_smart_agent): агент, який сам шукає товари на складі
+- [`hw05_content_pipeline`](hw05_content_pipeline): заголовок і вступ до статті через ланцюжки LangChain
 
 ## Запуск
 
@@ -38,7 +39,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-API-ключі зберігаються у файлі `.env` у корені репозиторію: достатньо скопіювати `.env.example` в `.env` і вписати свій `ANTHROPIC_API_KEY` (ДЗ 1 і 2) та `OPENROUTER_API_KEY` (ДЗ 3 і 4). Файл `.env` додано в `.gitignore`, тож на GitHub ключі не потраплять. Скрипти з будь-якої папки знаходять їх автоматично.
+API-ключі зберігаються у файлі `.env` у корені репозиторію: достатньо скопіювати `.env.example` в `.env` і вписати свій `ANTHROPIC_API_KEY` (ДЗ 1 і 2) та `OPENROUTER_API_KEY` (ДЗ 3–5). Файл `.env` додано в `.gitignore`, тож на GitHub ключі не потраплять. Скрипти з будь-якої папки знаходять їх автоматично.
 
 ## Додавання нового завдання
 
