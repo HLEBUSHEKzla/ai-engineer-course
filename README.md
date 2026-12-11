@@ -9,6 +9,7 @@
 - [`hw05_content_pipeline`](hw05_content_pipeline): заголовок і вступ до статті через ланцюжки LangChain
 - [`hw06_moderator_graph`](hw06_moderator_graph): модерація коментарів через граф на LangGraph
 - [`hw07_code_explorer`](hw07_code_explorer): пошук по коду за змістом, локально через Ollama і LanceDB
+- [`hw08_router_faq_bot`](hw08_router_faq_bot): бот підтримки роутера, який відповідає тільки за довідником (RAG)
 
 ## Запуск
 
@@ -41,7 +42,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-API-ключі зберігаються у файлі `.env` у корені репозиторію: достатньо скопіювати `.env.example` в `.env` і вписати свій `ANTHROPIC_API_KEY` (ДЗ 1 і 2) та `OPENROUTER_API_KEY` (ДЗ 3–6). Файл `.env` додано в `.gitignore`, тож на GitHub ключі не потраплять. Скрипти з будь-якої папки знаходять їх автоматично. Для ДЗ 7 ключ не потрібен, але треба встановити [Ollama](https://ollama.com/download).
+API-ключі зберігаються у файлі `.env` у корені репозиторію: достатньо скопіювати `.env.example` в `.env` і вписати свій `ANTHROPIC_API_KEY` (ДЗ 1 і 2) та `OPENROUTER_API_KEY` (ДЗ 3–6 і 8). Файл `.env` додано в `.gitignore`, тож на GitHub ключі не потраплять. Скрипти з будь-якої папки знаходять їх автоматично. Для ДЗ 7 ключ не потрібен, але треба встановити [Ollama](https://ollama.com/download), вона ж потрібна і для ДЗ 8.
 
 ## Додавання нового завдання
 
