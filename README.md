@@ -14,6 +14,7 @@
 - [`hw10_research_agent`](hw10_research_agent): ReAct-агент, який сам шукає у Вікіпедії і зберігає есе у файл
 - [`hw11_startup_team`](hw11_startup_team): команда агентів (архітектор і кодер) під керуванням супервізора на LangGraph
 - [`hw12_offline_rag`](hw12_offline_rag): RAG по приватному файлу повністю локально, з моделлю qwen2.5 в Ollama
+- [`hw13_dataset_builder`](hw13_dataset_builder): підготовка і перевірка датасету для файн-тюнінгу у форматі JSONL
 
 ## Запуск
 
